@@ -62,7 +62,7 @@ standard-chunk==3.13.0
 standard-sunau==3.13.0
 sympy==1.14.0
 threadpoolctl==3.6.0
-torch==2.10.0
+torch==2.13.0
 torchaudio==2.10.0
 torchmetrics==1.9.0
 tqdm==4.67.3
