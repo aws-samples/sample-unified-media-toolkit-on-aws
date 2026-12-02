@@ -15,7 +15,7 @@ filelock==3.25.1
 flatbuffers==25.12.19
 frozenlist==1.8.0
 fsspec==2026.2.0
-idna==3.11
+idna==3.15
 Jinja2==3.1.6
 jmespath==1.0.1
 joblib==1.5.3
