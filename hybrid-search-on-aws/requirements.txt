@@ -8,7 +8,7 @@ lance-namespace-urllib3-client==0.8.2
 lancedb==0.33.0
 numpy==2.4.6
 packaging==26.2
-pyarrow==24.0.0
+pyarrow==26.0.1
 pydantic==2.13.4
 pydantic_core==2.46.4
 python-dateutil==2.9.0.post0
